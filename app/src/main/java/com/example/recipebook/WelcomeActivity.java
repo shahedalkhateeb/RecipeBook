@@ -22,10 +22,12 @@ public class WelcomeActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
 
         FirebaseFirestore db = FirebaseFirestore.getInstance();
+
         FirebaseFirestoreSettings settings = new FirebaseFirestoreSettings.Builder()
                 .setPersistenceEnabled(true)
                 .setCacheSizeBytes(FirebaseFirestoreSettings.CACHE_SIZE_UNLIMITED)
                 .build();
+
         db.setFirestoreSettings(settings);
 
         binding = ActivityWelcomeBinding.inflate(getLayoutInflater());
